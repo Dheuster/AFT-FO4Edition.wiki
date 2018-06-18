@@ -228,7 +228,7 @@ C:\Program Files (x86)\Steam\SteamApps\common\Fallout 4\Papyrus Compiler\NppScri
 
 = Clone the Repository =
 
-Use an application such as [https://tortoisegit.org/ tortoisegit] to checkout a copy of the repository. Using tortoisegit, you would browse to the directory <code>C:\Program Files (x86)\Steam\SteamApps\common\</code>. Right Click the background and select "Git Clone". Use the URL: <code>https://github.com/Dheuster/AFT-FO4Edition</code>. Once the checkout is complete, copy the contents of the directory "AFT-FO4Edition" into the Fallout 4 directory.
+Use an application such as [https://tortoisegit.org/ tortoisegit] to checkout a copy of the repository. Using tortoisegit, you would browse to the directory <code>C:\Program Files (x86)\Steam\SteamApps\common\</code>. Right Click the background and select "Git Clone". Use the URL: <code>https://github.com/Dheuster/AFT-FO4Edition</code>. Once the checkout is complete, copy the contents of the directory "AFT-FO4Edition" into the Fallout 4 directory. MAKE SURE YOU INCLUDE THE HIDDEN .git FILE WITHIN AFT-FO4EDITION. (You may have to enable viewing hidden files and directories to see the file in order to copy it). 
 
 = First Time Use =
 
