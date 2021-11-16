@@ -42,6 +42,22 @@ However, these methods will not work unless you enable logging:
 
 '''NOTE''' Log output from [[Papyrus]] will be written to <code>..\Documents\My Games\Fallout 4\Logs\Script\Papyrus.0.log</code> or <code>..\Documents\My Games\Fallout 4\Logs\Script\User\</code> if you have configured a user log.
 
+== Enable Multiple Masters ==
+The [https://www.creationkit.com/ CreationKit] allows one to make a mod that enhances both the base game and DLC and/or other mods at the same time. This is common among newer mods that make use of and expose DLC content. The most common method of doing this is creating a STATIC DEPENDENCY on multiple MASTER resource files at the same time. 
+
+<blockquote>
+'' '''STATIC DEPENDENCY''' means the mod declares dependencies on other resources in its definition. Fallout 4 will not load a mod unless all static dependencies are already present on the users machine. So if you make use of DLC content (or the focus of a mod is to expand DLC content), your mod will not load unless the users has purchased the DLC or has already installed the other mods. The alternative is '''DYNAMIC DEPENDENCY''' which is when you programmitically load resources at runtime when your mod initializes. AFT Uses dynamic dependencies. Therefore users who don't own the DLC can run AFT and if they later purchase the DLC, AFT will load support for the DLC companions at that time, but not before. See the AFT ReadME for more information on DYNAMIC DEPENDENCIES.''
+</blockquote>
+To support a mod that depends on multiple masters, one must configure the Creation Kit to allow Multiple Masters. While AFT does not need this, other mods often do and enabling support for multiple masters makes debugging issues with other mods easier.
+
+# Open the file :  <code>C:\Program Files (x86)\Steam\steamapps\common\Fallout 4\CreationKit.ini</code>
+# Delete everything but the General Section and then add the following setting after it::
+<source lang="text">
+[General]
+bAllowMultipleMasterLoads=1
+</source>
+# Save the File as <code>C:\Program Files (x86)\Steam\steamapps\common\Fallout 4\CreationKitCustom.ini</code>
+
 == Notepad ++ : Setup Syntax Highlighting ==
 
 <ol><li>Create an XML file with the following content (you can call it whatever you like and save it anywhere you like). 
